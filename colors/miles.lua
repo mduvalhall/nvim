@@ -121,7 +121,7 @@ local groups = {
     PreProc = { fg = p.fg }, -- Define, Macro, PreCondit link here by default
     Type = { fg = p.type },
     StorageClass = { fg = p.fg },
-    Structure = { fg = p.blue },
+    Structure = { fg = p.func },
     Typedef = { link = 'Structure' },
     Special = { link = '@variable' }, -- Delimiter, SpecialChar, Tag, Debug link here by default
     SpecialComment = { link = 'Todo' },
